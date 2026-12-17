@@ -1,0 +1,8 @@
+n=3 p=2: transporter consistent with stab_H at [I]
+word length searched: 3; distinct elements: 42
+generator 0: 
+generator 1: s1 s2 
+generator 2: S2 S1 
+generator 3: s1 s2 s1 
+generator 4: S1 
+generator 5: s2 

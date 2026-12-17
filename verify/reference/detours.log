@@ -1,0 +1,5 @@
+subspaces: 372
+vertex E6_96: type (0,0,-1,-1,-3) E=6
+horizontal neighbors 118, without a common lower neighbor 2
+  label 6 (dim 1): type (0,0,-1,-1,-3)  v in Link(w) at label 356; two-step detours: 52
+  label 347 (dim 4): type (0,0,-1,-1,-3)  v in Link(w) at label 15; two-step detours: 52

@@ -1,0 +1,7 @@
+tau b = t b: True
+kappa^4 = I exactly: True
+kappa fixes L_1, order modulo scalars: True 4
+level-0 neighbors of [I] with transporters: 40 (0s)
+missing: 14
+Orb_7(L_1): 70213 (2s)
+transporters now: 40/40 (2s)

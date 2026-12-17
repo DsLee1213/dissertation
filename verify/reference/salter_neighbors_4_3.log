@@ -1,0 +1,3 @@
+(n,p)=(4,3): |S_n-image| = 24; 26 neighbors processed:
+     b: in A+, no homothety multiple extends 24
+     c: extends to Salter target 96

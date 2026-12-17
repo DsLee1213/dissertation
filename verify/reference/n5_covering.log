@@ -1,0 +1,61 @@
+(0) labels of Link(L_c) by height: 40 downward, 20 horizontal, 5 upward; the same for c = 1..12: True
+
+(1) the elements used: P^-1 g P = [[t^k, r], [0, X]]
+   kappa                  k =  0 ; deg_t r =    1 ; X in GL_3(O): True  ; g b = t^k b: True ; unitary: True
+   n_{t^-1 b2, t+t^2}     k =  0 ; deg_t r =    3 ; X in GL_3(O): True  ; g b = t^k b: True ; unitary: True
+   n_{0,w^3}              k =  0 ; deg_t r =    4 ; X in GL_3(O): True  ; g b = t^k b: True ; unitary: True
+   n_{t^-2 b2, t+t^2}     k =  0 ; deg_t r =    4 ; X in GL_3(O): True  ; g b = t^k b: True ; unitary: True
+   n_{t^-3 b3, t}         k =  0 ; deg_t r =    4 ; X in GL_3(O): True  ; g b = t^k b: True ; unitary: True
+   n_{0,w^4}              k =  0 ; deg_t r =    5 ; X in GL_3(O): True  ; g b = t^k b: True ; unitary: True
+   n_{t^-3 b2, t+t^2}     k =  0 ; deg_t r =    5 ; X in GL_3(O): True  ; g b = t^k b: True ; unitary: True
+   n_{t^-4 b3, t}         k =  0 ; deg_t r =    5 ; X in GL_3(O): True  ; g b = t^k b: True ; unitary: True
+   n_{0,w^11}             k =  0 ; deg_t r =   12 ; X in GL_3(O): True  ; g b = t^k b: True ; unitary: True
+   n_{t^-10 b2, t+t^2}    k =  0 ; deg_t r =   12 ; X in GL_3(O): True  ; g b = t^k b: True ; unitary: True
+   n_{t^-11 b3, t}        k =  0 ; deg_t r =   12 ; X in GL_3(O): True  ; g b = t^k b: True ; unitary: True
+   tau                    k =  1 ; deg_t r =    1 ; X in GL_3(O): False ; g b = t^k b: True ; unitary: True
+   g5                     k =  0 ; deg_t r =    1 ; X in GL_3(O): False ; g b = t^k b: True ; unitary: True
+   g7                     k =  0 ; deg_t r =    1 ; X in GL_3(O): False ; g b = t^k b: True ; unitary: True
+   g21                    k =  0 ; deg_t r =    0 ; X in GL_3(O): False ; g b = t^k b: True ; unitary: True
+   kappa: k = 0, deg_t r = 1, X in GL_3(O): True  => kappa fixes L_c for every c >= 1 (Lemma 11.6(i))
+   X mod u: kappa I + v 1^T with v = (0,1,1); n_{t^-1 b2, t+t^2} I + v 1^T with v = (1,1,0): True
+
+(2) residue images on Link(L_c), c = 4..12
+   c= 4: the five elements fix L_c: True ; residue images as stated: True ; generated group: order 32, equal to Theta: True
+   c= 5: the five elements fix L_c: True ; residue images as stated: True ; generated group: order 32, equal to Theta: True
+   c= 6: the five elements fix L_c: True ; residue images as stated: True ; generated group: order 32, equal to Theta: True
+   c= 7: the five elements fix L_c: True ; residue images as stated: True ; generated group: order 32, equal to Theta: True
+   c= 8: the five elements fix L_c: True ; residue images as stated: True ; generated group: order 32, equal to Theta: True
+   c= 9: the five elements fix L_c: True ; residue images as stated: True ; generated group: order 32, equal to Theta: True
+   c=10: the five elements fix L_c: True ; residue images as stated: True ; generated group: order 32, equal to Theta: True
+   c=11: the five elements fix L_c: True ; residue images as stated: True ; generated group: order 32, equal to Theta: True
+   c=12: the five elements fix L_c: True ; residue images as stated: True ; generated group: order 32, equal to Theta: True
+
+(3) the twenty representatives g L_{c+j}
+   up     1              k =  0 ; deg_t r - j - k = -inf ; label [0, 1]                           (upward) ; equals the label found for c = 1..12: True
+   up     tau^-1         k = -1 ; deg_t r - j - k =    0 ; label [0, 1, 6, 7, 10, 11, 12, 13]     (upward) ; equals the label found for c = 1..12: True
+   up     g5             k =  0 ; deg_t r - j - k =    0 ; label [0, 1, 12, 13]                   (upward) ; equals the label found for c = 1..12: True
+   up     g7             k =  0 ; deg_t r - j - k =    0 ; label [0, 1, 10, 11]                   (upward) ; equals the label found for c = 1..12: True
+   up     g21            k =  0 ; deg_t r - j - k =   -1 ; label [0, 1, 6, 7]                     (upward) ; equals the label found for c = 1..12: True
+   down   (1)^-1         k =  0 ; deg_t r - j - k = -inf ; label [0, 2, 4, 6, 8, 10, 12, 14]      (downward) ; equals the label found for c = 1..12: True
+   down   (tau^-1)^-1    k =  1 ; deg_t r - j - k =    1 ; label [0, 4]                           (downward) ; equals the label found for c = 1..12: True
+   down   (g5)^-1        k =  0 ; deg_t r - j - k =    1 ; label [0, 2, 8, 10]                    (downward) ; equals the label found for c = 1..12: True
+   down   (g7)^-1        k =  0 ; deg_t r - j - k =    1 ; label [0, 4, 8, 12]                    (downward) ; equals the label found for c = 1..12: True
+   down   (g21)^-1       k =  0 ; deg_t r - j - k =    1 ; label [0, 2, 4, 6]                     (downward) ; equals the label found for c = 1..12: True
+   hor    tau            k =  1 ; deg_t r - j - k =    0 ; label [0, 1, 4, 5]                     (horizontal) ; equals the label found for c = 1..12: True
+   hor    tau^-1         k = -1 ; deg_t r - j - k =    1 ; label [0, 6, 10, 12]                   (horizontal) ; equals the label found for c = 1..12: True
+   hor    g5             k =  0 ; deg_t r - j - k =    1 ; label [0, 12]                          (horizontal) ; equals the label found for c = 1..12: True
+   hor    g5^-1          k =  0 ; deg_t r - j - k =    0 ; label [0, 1, 2, 3, 8, 9, 10, 11]       (horizontal) ; equals the label found for c = 1..12: True
+   hor    g7             k =  0 ; deg_t r - j - k =    1 ; label [0, 10]                          (horizontal) ; equals the label found for c = 1..12: True
+   hor    g7^-1          k =  0 ; deg_t r - j - k =    0 ; label [0, 1, 4, 5, 8, 9, 12, 13]       (horizontal) ; equals the label found for c = 1..12: True
+   hor    g21            k =  0 ; deg_t r - j - k =    0 ; label [0, 6]                           (horizontal) ; equals the label found for c = 1..12: True
+   hor    g21^-1         k =  0 ; deg_t r - j - k =    0 ; label [0, 1, 2, 3, 4, 5, 6, 7]         (horizontal) ; equals the label found for c = 1..12: True
+   hor    g5^-1 g7^-1    k =  0 ; deg_t r - j - k =    0 ; label [0, 1, 8, 9]                     (horizontal) ; equals the label found for c = 1..12: True
+   hor    tau g7         k =  1 ; deg_t r - j - k = -inf ; label [0, 1, 4, 5, 10, 11, 14, 15]     (horizontal) ; equals the label found for c = 1..12: True
+   all twenty: deg_t r - j - k <= 1, labels c-independent and of the expected height: True
+
+(4) coverage of the labels by the orbits of the twenty representative labels
+   Theta (c >= 4): downward 40/40, horizontal 20/20, upward 5/5
+   stab_H(L_2), order 32: every element fixes L_2, maps b to t^k b and acts on b^perp/Kb as t^k: True ; downward 40/40, horizontal 20/20, upward 5/5
+   stab_H(L_3), order 256: every element fixes L_3, maps b to t^k b and acts on b^perp/Kb as t^k: True ; downward 40/40, horizontal 20/20, upward 5/5
+
+Lemma 14.2: all checks passed

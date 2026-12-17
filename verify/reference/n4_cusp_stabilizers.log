@@ -1,0 +1,9 @@
+|stab_H(L_1)| = 16  (0s)
+|stab_H(L_2)| = 64  (0s)
+|stab_H(L_3)| = 256  (0s)
+|stab_H(L_4)| = 1024  (0s)
+nested: True
+heights of L_0..L_4: [0, 1, 2, 3, 4]
+Link(L_1): 6 orbits of stab(L_1); spectrum {4: 8, 16: 4, 64: 2} ; (kind, stabilizer order): {('up', 64): 2, ('down', 4): 8, ('hor', 16): 4}  (0s)
+Link(L_2): 6 orbits of stab(L_2); spectrum {16: 8, 64: 4, 256: 2} ; (kind, stabilizer order): {('up', 256): 2, ('down', 16): 8, ('hor', 64): 4}  (0s)
+Link(L_3): 6 orbits of stab(L_3); spectrum {64: 8, 256: 4, 1024: 2} ; (kind, stabilizer order): {('up', 1024): 2, ('down', 64): 8, ('hor', 256): 4}  (1s)

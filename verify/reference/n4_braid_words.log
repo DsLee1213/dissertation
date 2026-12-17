@@ -1,0 +1,11 @@
+depth 1: 7 group elements, orbit sizes {0: 7, 1: 7, 2: 7, 3: 7, 4: 7} (0s)
+depth 2: 33 group elements, orbit sizes {0: 31, 1: 31, 2: 31, 3: 31, 4: 31} (0s)
+depth 3: 131 group elements, orbit sizes {0: 113, 1: 108, 2: 108, 3: 108, 4: 108} (0s)
+depth 4: 469 group elements, orbit sizes {0: 373, 1: 347, 2: 342, 3: 342, 4: 342} (0s)
+depth 5: 1579 group elements, orbit sizes {0: 1173, 1: 1075, 2: 1049, 3: 1044, 4: 1044} (0s)
+depth 6: 5084 group elements, orbit sizes {0: 3597, 1: 3265, 2: 3167, 3: 3141, 4: 3136} (0s)
+depth 7: 15914 group elements, orbit sizes {0: 10885, 1: 9813, 2: 9485, 3: 9387, 4: 9361} (0s)
+Link(L_0): classification by G-orbits of L_j found by words: {(1,): 2, (0,): 12}
+Link(L_1): classification by G-orbits of L_j found by words: {(2,): 2, (0,): 5, (): 3, (1,): 4}
+Link(L_2): classification by G-orbits of L_j found by words: {(3,): 2, (1,): 4, (): 5, (2,): 3}
+Link(L_3): classification by G-orbits of L_j found by words: {(4,): 2, (2,): 3, (): 6, (3,): 3}

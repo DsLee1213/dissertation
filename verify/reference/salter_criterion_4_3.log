@@ -1,0 +1,5 @@
+theta_3: unitary for the Squier form, h^* J h = J: True
+theta_3(1) = [[1, 0, 0], [1, 2, 1], [0, 0, 1]] ; |S_4-image at t = 1| = 24 ; multipliers c in F_3^x with c theta_3(1) in the S_4-image: [1]
+criterion for all multiples c t^k theta_3, c in F_3^x, 0 <= k < 8: {'lambda not integral': 14, 'A(1) not a permutation': 2}
+criterion for the multiples in A+ (c in [1]): {'lambda not integral': 8}
+some multiple in A+ satisfies (E): False ; some multiple lies in Salter's target: False

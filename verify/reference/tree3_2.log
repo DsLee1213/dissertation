@@ -1,0 +1,6 @@
+n=3 p=2: transporter consistent with stab_H at [I]
+vertex types: 1; edges recorded: 3; generators: 6 (0s)
+classification of generators: {'c': 6}
+stabilizer of [I]: ['c', 'c', 'c']
+edge transporters: ['c', 'c', 'c']
+braid generators: ['c', 'c']

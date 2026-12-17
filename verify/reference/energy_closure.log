@@ -1,0 +1,19 @@
+subspaces: 372
+representatives of energy <= 6: I l1 l2 l3 Pi1 Pi2 L2(l1) L2(l3) L2(l2) E6_96 E6_256
+I: |stab| 6, 76 label orbits, 76 of energy <= 6 tested; energy <= 6 neighbors by orbit: I:160 Pi1:12 Pi2:2 l1:84 l2:72 l3:42
+l1: |stab| 8, 92 label orbits, 90 of energy <= 6 tested; energy <= 6 neighbors by orbit: I:112 L2(l1):8 L2(l2):4 L2(l3):2 Pi1:20 l1:124 l2:72 l3:28
+l2: |stab| 8, 96 label orbits, 92 of energy <= 6 tested; energy <= 6 neighbors by orbit: E6_96:14 I:96 L2(l1):4 L2(l2):6 L2(l3):2 Pi1:26 l1:72 l2:120 l3:28
+l3: |stab| 16, 72 label orbits, 70 of energy <= 6 tested; energy <= 6 neighbors by orbit: E6_256:14 I:112 L2(l1):4 L2(l2):4 L2(l3):6 Pi2:6 l1:56 l2:56 l3:112
+Pi1: |stab| 32, 68 label orbits, 52 of energy <= 6 tested; energy <= 6 neighbors by orbit: E6_96:18 I:64 L2(l1):8 L2(l2):12 Pi1:62 l1:80 l2:104
+Pi2: |stab| 384, 20 label orbits, 14 of energy <= 6 tested; energy <= 6 neighbors by orbit: E6_256:24 I:128 L2(l3):24 Pi2:32 l3:144
+L2(l1): |stab| 128, 62 label orbits, 42 of energy <= 6 tested; energy <= 6 neighbors by orbit: L2(l1):52 L2(l2):24 L2(l3):12 Pi1:32 l1:128 l2:64 l3:32
+L2(l3): |stab| 256, 48 label orbits, 32 of energy <= 6 tested; energy <= 6 neighbors by orbit: E6_256:16 L2(l1):24 L2(l2):24 L2(l3):40 Pi2:16 l1:64 l2:64 l3:96
+L2(l2): |stab| 128, 64 label orbits, 40 of energy <= 6 tested; energy <= 6 neighbors by orbit: E6_96:16 L2(l1):24 L2(l2):40 L2(l3):12 Pi1:48 l1:64 l2:96 l3:32
+E6_96: |stab| 96, 34 label orbits, 24 of energy <= 6 tested; energy <= 6 neighbors by orbit: E6_96:106 L2(l2):12 Pi1:54 l2:168
+E6_256: |stab| 256, 32 label orbits, 20 of energy <= 6 tested; energy <= 6 neighbors by orbit: E6_256:88 L2(l3):16 Pi2:16 l3:224
+new orbits of energy <= 6: 0
+L2(l1): type (1,-1,-1,-2,-2) E=6 (a) yes (b) yes (b') yes
+L2(l3): type (1,-1,-1,-2,-2) E=6 (a) yes (b) yes (b') yes
+L2(l2): type (1,-1,-1,-2,-2) E=6 (a) yes (b) yes (b') yes
+E6_96: type (0,0,-1,-1,-3) E=6 (a) yes (b) NO (b') yes
+E6_256: type (0,0,-1,-1,-3) E=6 (a) yes (b) yes (b') yes

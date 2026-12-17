@@ -1,0 +1,60 @@
+isotropic points 15 (orbits of l1, l2, l3: 6, 6, 3), totally isotropic planes 7 (orbits of Pi1, Pi2: 6, 1); flags l < Pi: 21
+<C>-orbits of flags: 4; (l1 < Pi1) x 6 (l3 < Pi2) x 3 (l2 < Pi1) x 6 (l2 < Pi1) x 6
+27 vertices: splitting types and neighbor spectra (20s)
+  same invariants: (1,2) of l1<Pi1 and (1,2) of l2<Pi1#1; transporter found (1s)
+  same invariants: (1,1) of l1<Pi1 and (1,1) of l2<Pi1#2; transporter found (0s)
+  same invariants: (2,1) of l1<Pi1 and (2,1) of l2<Pi1#2; transporter found (0s)
+  same invariants: (1,2) of l1<Pi1 and (1,2) of l2<Pi1#2; transporter found (1s)
+23 Hbar-orbits; 4 transporter searches (21s)
+  V1 = (1,1) of l1<Pi1 = (1,1) of l2<Pi1#2: same orbit True, distinct from the labels before it True
+  V2 = (1,1) of l2<Pi1#1: same orbit True, distinct from the labels before it True
+  V3 = (1,1) of l3<Pi2: same orbit True, distinct from the labels before it True
+  V4 = (2,1) of l1<Pi1 = (2,1) of l2<Pi1#2: same orbit True, distinct from the labels before it True
+  V5 = (2,1) of l2<Pi1#1: same orbit True, distinct from the labels before it True
+  V6 = (2,1) of l3<Pi2: same orbit True, distinct from the labels before it True
+  V7 = (1,2) of l1<Pi1 = (1,2) of l2<Pi1#2 = (1,2) of l2<Pi1#1: same orbit True, distinct from the labels before it True
+  V8 = (1,2) of l3<Pi2: same orbit True, distinct from the labels before it True
+the 15 wall vertices L_c(W) lie in 15 distinct orbits: True
+sector a = l2<Pi1#2, the flag <e1+e2+e5> < Pi1; sector b = l2<Pi1#1, the flag <e1+e4+e5> < Pi1
+orbits (splitting type, energy, and |stab| for the vertices at distance at most 2 from [I]):
+  L1(l1)   (0,-1,-1,-1,-2)    E =  2  |stab| = 8    : L1(l1)
+  L2(l1)   (1,-1,-1,-2,-2)    E =  6  |stab| = 128  : L2(l1)
+  L3(l1)   (2,-1,-1,-2,-3)    E = 14                : L3(l1)
+  L1(l2)   (0,-1,-1,-1,-2)    E =  2  |stab| = 8    : L1(l2)
+  L2(l2)   (1,-1,-1,-2,-2)    E =  6  |stab| = 128  : L2(l2)
+  L3(l2)   (2,-1,-1,-2,-3)    E = 14                : L3(l2)
+  L1(l3)   (0,-1,-1,-1,-2)    E =  2  |stab| = 16   : L1(l3)
+  L2(l3)   (1,-1,-1,-2,-2)    E =  6  |stab| = 256  : L2(l3)
+  L3(l3)   (2,-1,-1,-2,-3)    E = 14                : L3(l3)
+  L1(Pi1)  (0,0,-1,-2,-2)     E =  4  |stab| = 32   : L1(Pi1)
+  L2(Pi1)  (1,1,-2,-2,-3)     E = 14  |stab| = 1536 : L2(Pi1)
+  L3(Pi1)  (2,2,-3,-3,-3)     E = 30                : L3(Pi1)
+  L1(Pi2)  (0,0,-1,-2,-2)     E =  4  |stab| = 384  : L1(Pi2)
+  L2(Pi2)  (1,1,-1,-3,-3)     E = 16  |stab| = 24576: L2(Pi2)
+  L3(Pi2)  (2,2,-1,-4,-4)     E = 36                : L3(Pi2)
+  V1       (1,0,-2,-2,-2)     E =  8  |stab| = 256  : (1,1) of l1<Pi1, (1,1) of l2<Pi1#2
+  V4       (2,0,-2,-2,-3)     E = 16                : (2,1) of l1<Pi1, (2,1) of l2<Pi1#2
+  V7       (2,1,-2,-3,-3)     E = 22                : (1,2) of l1<Pi1, (1,2) of l2<Pi1#1, (1,2) of l2<Pi1#2
+  V3       (1,0,-1,-2,-3)     E = 10  |stab| = 1024 : (1,1) of l3<Pi2
+  V6       (2,0,-1,-3,-3)     E = 18                : (2,1) of l3<Pi2
+  V8       (2,1,-1,-3,-4)     E = 26                : (1,2) of l3<Pi2
+  V2       (1,0,-1,-2,-3)     E = 10  |stab| = 256  : (1,1) of l2<Pi1#1
+  V5       (2,0,-1,-3,-3)     E = 18                : (2,1) of l2<Pi1#1
+n6_reps.txt:
+  I        = the representative I: True
+  l1       = the representative l1: True
+  l2       = the representative l2: True
+  l3       = the representative l3: True
+  Pi1      = the representative Pi1: True
+  Pi2      = the representative Pi2: True
+  L2(l1)   (1,-1,-1,-2,-2)    E =  6 : the orbit of L2(l1)
+  L2(l3)   (1,-1,-1,-2,-2)    E =  6 : the orbit of L2(l3)
+  L2(l2)   (1,-1,-1,-2,-2)    E =  6 : the orbit of L2(l2)
+  V1       (1,0,-2,-2,-2)     E =  8 : the orbit of V1
+  E6_96    (0,0,-1,-1,-3)     E =  6 : not among the vertices above
+  V2       (1,0,-1,-2,-3)     E = 10 : the orbit of V2
+  E6_256   (0,0,-1,-1,-3)     E =  6 : not among the vertices above
+  V3       (1,0,-1,-2,-3)     E = 10 : the orbit of V3
+  L2(Pi1)  (1,1,-2,-2,-3)     E = 14 : the orbit of L2(Pi1)
+  L2(Pi2)  (1,1,-1,-3,-3)     E = 16 : the orbit of L2(Pi2)
+done (47s)

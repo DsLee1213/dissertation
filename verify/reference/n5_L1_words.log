@@ -1,0 +1,12 @@
+tau b = t b: True
+kappa^4 = I exactly: True
+kappa fixes L_1, order modulo scalars: True 4
+level-0 neighbors of [I] with transporters: 40 (0s)
+depth 1: transporters L_1 -> level-1 neighbors of L_1: 8/40 (1s)
+depth 2: transporters L_1 -> level-1 neighbors of L_1: 12/40 (1s)
+depth 3: transporters L_1 -> level-1 neighbors of L_1: 18/40 (1s)
+depth 4: transporters L_1 -> level-1 neighbors of L_1: 26/40 (1s)
+depth 5: transporters L_1 -> level-1 neighbors of L_1: 26/40 (1s)
+depth 6: transporters L_1 -> level-1 neighbors of L_1: 26/40 (1s)
+depth 7: transporters L_1 -> level-1 neighbors of L_1: 26/40 (1s)
+depth 8: transporters L_1 -> level-1 neighbors of L_1: 26/40 (3s)

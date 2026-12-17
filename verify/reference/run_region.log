@@ -1,0 +1,10 @@
+level-one vertices: 41 (L_1 and its level-one neighbors), 157 with their partners
+Y: 202432 group points; 1256 translates of the loop of R (30 edges each), 157 translates of gamma (8 edges)
+Y: 1343896 edges
+W: 41 level-one vertices; 820 edges to group points of Y, 172 edges among themselves
+[Y] generators 1141465, triangles 2233636, cells along R 1256, cells along gamma 157
+[Y] after collapsing: 2754 generators, 15767 relators -> region/pres_Y.txt
+pi_1(Y) after Tietze moves: 1022 generators, 0 relators  => free group F_1022
+[YW] generators 1142416, triangles 2235968, cells along R 1256, cells along gamma 157
+[YW] after collapsing: 2385 generators, 11832 relators -> region/pres_YW.txt
+pi_1(Y u W) after Tietze moves: 1022 generators, 0 relators  => free group F_1022

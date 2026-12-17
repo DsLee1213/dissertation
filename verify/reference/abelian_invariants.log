@@ -1,0 +1,9 @@
+a -> 5-cycle, b -> transposition (0 1): every relator maps to the identity of S_5
+Reidemeister-Schreier: 120 cosets, 121 Schreier generators
+
+all five     free rank 0; invariant factors [2, 2, 2, 2, 2, 2, 2, 2, 20]; 2-part [2, 2, 2, 2, 2, 2, 2, 2, 4]; 3-part 0; 5-part [5]; other primes: none | dim mod 2: 9, mod 3: 0, mod 5: 1
+drop a^5     free rank 0; invariant factors [2, 2, 2, 2, 2, 2, 2, 2, 20]; 2-part [2, 2, 2, 2, 2, 2, 2, 2, 4]; 3-part 0; 5-part [5]; other primes: none | dim mod 2: 9, mod 3: 0, mod 5: 1
+drop (Ab)^4  free rank 0; invariant factors [2, 2, 2, 2, 2, 2, 2, 2, 20]; 2-part [2, 2, 2, 2, 2, 2, 2, 2, 4]; 3-part 0; 5-part [5]; other primes: none | dim mod 2: 9, mod 3: 0, mod 5: 1
+drop r       free rank 0; invariant factors [2, 2, 2, 2, 2, 2, 2, 2, 2, 20]; 2-part [2, 2, 2, 2, 2, 2, 2, 2, 2, 4]; 3-part 0; 5-part [5]; other primes: none | dim mod 2: 10, mod 3: 0, mod 5: 1
+drop R       free rank 0; invariant factors [2, 2, 2, 2, 4, 4, 4, 4, 20]; 2-part [2, 2, 2, 2, 4, 4, 4, 4, 4]; 3-part 0; 5-part [5]; other primes: none | dim mod 2: 9, mod 3: 0, mod 5: 1
+drop R'      free rank 0; invariant factors [2, 2, 2, 2, 2, 2, 2, 2, 20]; 2-part [2, 2, 2, 2, 2, 2, 2, 2, 4]; 3-part 0; 5-part [5]; other primes: none | dim mod 2: 9, mod 3: 0, mod 5: 1

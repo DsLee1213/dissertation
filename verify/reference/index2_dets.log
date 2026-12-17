@@ -1,0 +1,61 @@
+n=3: deg det(tJ_L)=4, det(t J^u) = t^a(1+t)^b? deg 4 ; factors of det(tJ_L): [deg 1]^2 [deg 2]^1
+   factors of det(tJ^u): [2]^2 [3]^2
+   (1+t): exponent in det J_L = 2, min valuation of Cramer numerators = 2, denominator exponent of w = 0
+   factor deg 2 mult 1 self-reciprocal(inert) ord(t)=3 rank J mod P=1, w-bar NONZERO, denominator exponent 1, ord(t mod P^f)=3
+   defect at the places dividing (t^n-1)/(t-1) other than 1+t: prod|U(O/P^f)| / lcm ord = 3 / 3 = 1.0000 
+n=4: deg det(tJ_L)=6, det(t J^u) = t^a(1+t)^b? deg 6 ; factors of det(tJ_L): [deg 1]^6
+   factors of det(tJ^u): [2]^2 [3]^4
+   (1+t): exponent in det J_L = 6, min valuation of Cramer numerators = 3, denominator exponent of w = 3
+   defect at the places dividing (t^n-1)/(t-1) other than 1+t: prod|U(O/P^f)| / lcm ord = 1 / 1 = 1.0000 
+n=5: deg det(tJ_L)=8, det(t J^u) = t^a(1+t)^b? deg 8 ; factors of det(tJ_L): [deg 1]^4 [deg 4]^1
+   factors of det(tJ^u): [2]^2 [3]^4 [7]^1
+   (1+t): exponent in det J_L = 4, min valuation of Cramer numerators = 4, denominator exponent of w = 0
+   factor deg 4 mult 1 self-reciprocal(inert) ord(t)=5 rank J mod P=3, w-bar NONZERO, denominator exponent 1, ord(t mod P^f)=5
+   defect at the places dividing (t^n-1)/(t-1) other than 1+t: prod|U(O/P^f)| / lcm ord = 5 / 5 = 1.0000 
+n=6: deg det(tJ_L)=10, det(t J^u) = t^a(1+t)^b? deg 10 ; factors of det(tJ_L): [deg 1]^6 [deg 2]^2
+   factors of det(tJ^u): [2]^2 [3]^8
+   (1+t): exponent in det J_L = 6, min valuation of Cramer numerators = 5, denominator exponent of w = 1
+   factor deg 2 mult 2 self-reciprocal(inert) ord(t)=3 rank J mod P=4, w-bar NONZERO, denominator exponent 2, ord(t mod P^f)=6
+   defect at the places dividing (t^n-1)/(t-1) other than 1+t: prod|U(O/P^f)| / lcm ord = 6 / 6 = 1.0000 (P-parts not squarefree)
+n=7: deg det(tJ_L)=12, det(t J^u) = t^a(1+t)^b? deg 12 ; factors of det(tJ_L): [deg 1]^6 [deg 3]^1 [deg 3]^1
+   factors of det(tJ^u): [2]^2 [3]^6 [1f]^1
+   (1+t): exponent in det J_L = 6, min valuation of Cramer numerators = 6, denominator exponent of w = 0
+   factor deg 3 mult 1 split ord(t)=7 rank J mod P=5, w-bar NONZERO, denominator exponent 1, ord(t mod P^f)=7
+   factor deg 3 mult 1 split ord(t)=7 rank J mod P=5, w-bar NONZERO, denominator exponent 1, ord(t mod P^f)=7
+   defect at the places dividing (t^n-1)/(t-1) other than 1+t: prod|U(O/P^f)| / lcm ord = 7 / 7 = 1.0000 
+n=8: deg det(tJ_L)=14, det(t J^u) = t^a(1+t)^b? deg 14 ; factors of det(tJ_L): [deg 1]^14
+   factors of det(tJ^u): [2]^2 [3]^8 [7]^2
+   (1+t): exponent in det J_L = 14, min valuation of Cramer numerators = 7, denominator exponent of w = 7
+   defect at the places dividing (t^n-1)/(t-1) other than 1+t: prod|U(O/P^f)| / lcm ord = 1 / 1 = 1.0000 
+n=9: deg det(tJ_L)=16, det(t J^u) = t^a(1+t)^b? deg 16 ; factors of det(tJ_L): [deg 1]^8 [deg 2]^1 [deg 6]^1
+   factors of det(tJ^u): [2]^2 [3]^8 [b]^1 [d]^1
+   (1+t): exponent in det J_L = 8, min valuation of Cramer numerators = 8, denominator exponent of w = 0
+   factor deg 2 mult 1 self-reciprocal(inert) ord(t)=3 rank J mod P=7, w-bar NONZERO, denominator exponent 1, ord(t mod P^f)=3
+   factor deg 6 mult 1 self-reciprocal(inert) ord(t)=9 rank J mod P=7, w-bar NONZERO, denominator exponent 1, ord(t mod P^f)=9
+   defect at the places dividing (t^n-1)/(t-1) other than 1+t: prod|U(O/P^f)| / lcm ord = 27 / 9 = 3.0000 
+n=10: deg det(tJ_L)=18, det(t J^u) = t^a(1+t)^b? deg 18 ; factors of det(tJ_L): [deg 1]^10 [deg 4]^2
+   factors of det(tJ^u): [2]^2 [3]^16
+   (1+t): exponent in det J_L = 10, min valuation of Cramer numerators = 9, denominator exponent of w = 1
+   factor deg 4 mult 2 self-reciprocal(inert) ord(t)=5 rank J mod P=8, w-bar NONZERO, denominator exponent 2, ord(t mod P^f)=10
+   defect at the places dividing (t^n-1)/(t-1) other than 1+t: prod|U(O/P^f)| / lcm ord = 20 / 10 = 2.0000 (P-parts not squarefree)
+n=11: deg det(tJ_L)=20, det(t J^u) = t^a(1+t)^b? deg 20 ; factors of det(tJ_L): [deg 1]^10 [deg 10]^1
+   factors of det(tJ^u): [2]^2 [3]^10 [7]^1 [49]^1
+   (1+t): exponent in det J_L = 10, min valuation of Cramer numerators = 10, denominator exponent of w = 0
+   factor deg 10 mult 1 self-reciprocal(inert) ord(t)=11 rank J mod P=9, w-bar NONZERO, denominator exponent 1, ord(t mod P^f)=11
+   defect at the places dividing (t^n-1)/(t-1) other than 1+t: prod|U(O/P^f)| / lcm ord = 33 / 11 = 3.0000 
+n=12: deg det(tJ_L)=22, det(t J^u) = t^a(1+t)^b? deg 22 ; factors of det(tJ_L): [deg 1]^14 [deg 2]^4
+   factors of det(tJ^u): [2]^2 [3]^12 [1f]^2
+   (1+t): exponent in det J_L = 14, min valuation of Cramer numerators = 11, denominator exponent of w = 3
+   factor deg 2 mult 4 self-reciprocal(inert) ord(t)=3 rank J mod P=10, w-bar NONZERO, denominator exponent 4, ord(t mod P^f)=12
+   defect at the places dividing (t^n-1)/(t-1) other than 1+t: prod|U(O/P^f)| / lcm ord = 24 / 12 = 2.0000 (P-parts not squarefree)
+n=13: deg det(tJ_L)=24, det(t J^u) = t^a(1+t)^b? deg 24 ; factors of det(tJ_L): [deg 1]^12 [deg 12]^1
+   factors of det(tJ^u): [2]^2 [3]^12 [7ff]^1
+   (1+t): exponent in det J_L = 12, min valuation of Cramer numerators = 12, denominator exponent of w = 0
+   factor deg 12 mult 1 self-reciprocal(inert) ord(t)=13 rank J mod P=11, w-bar NONZERO, denominator exponent 1, ord(t mod P^f)=13
+   defect at the places dividing (t^n-1)/(t-1) other than 1+t: prod|U(O/P^f)| / lcm ord = 65 / 13 = 5.0000 
+n=14: deg det(tJ_L)=26, det(t J^u) = t^a(1+t)^b? deg 26 ; factors of det(tJ_L): [deg 1]^14 [deg 3]^2 [deg 3]^2
+   factors of det(tJ^u): [2]^2 [3]^16 [7]^4
+   (1+t): exponent in det J_L = 14, min valuation of Cramer numerators = 13, denominator exponent of w = 1
+   factor deg 3 mult 2 split ord(t)=7 rank J mod P=12, w-bar NONZERO, denominator exponent 2, ord(t mod P^f)=14
+   factor deg 3 mult 2 split ord(t)=7 rank J mod P=12, w-bar NONZERO, denominator exponent 2, ord(t mod P^f)=14
+   defect at the places dividing (t^n-1)/(t-1) other than 1+t: prod|U(O/P^f)| / lcm ord = 56 / 14 = 4.0000 (P-parts not squarefree)

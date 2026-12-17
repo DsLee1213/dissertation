@@ -1,0 +1,10 @@
+|stab_H([I])| = 4 ; all constant: True
+x = beta_4(s1 s2 s3) (normalized) constant: True ; x in stab: True
+x modulo 2 = [[0, 0, 1], [1, 0, 1], [0, 1, 1]]
+  <x>-orbit of size 4, dim 1, |stab| = 4 : [[0, 1], [0, 2], [0, 4], [0, 7]]
+  <x>-orbit of size 2, dim 1, |stab| = 4 : [[0, 3], [0, 6]]
+  <x>-orbit of size 1, dim 1, |stab| = 16 : [[0, 5]]
+  <x>-orbit of size 4, dim 2, |stab| = 4 : [[0, 1, 2, 3], [0, 2, 4, 6], [0, 3, 4, 7], [0, 1, 6, 7]]
+  <x>-orbit of size 2, dim 2, |stab| = 4 : [[0, 1, 4, 5], [0, 2, 5, 7]]
+  <x>-orbit of size 1, dim 2, |stab| = 16 : [[0, 3, 5, 6]]
+Link([I]) spectrum: {4: 12, 16: 2}

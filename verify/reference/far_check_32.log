@@ -1,0 +1,47 @@
+subspaces: 372
+  class 1111|PPPMNPMNNNNNNNN: 1 minimal points, steps 
+  class 11=>|PPPPNPMMNNNNNNN: 1 minimal points, steps 
+  class 1>11|PPPPMPPMNNNNNNN: 1 minimal points, steps 
+  class 1>1=|PPPMMPMNNNNNNNN: 1 minimal points, steps 
+  class 1>1>|PPPPNPPMNNNNNNN: 2 minimal points, steps 
+  class 1>=1|PPPPMPMMNNNNNNN: 1 minimal points, steps 
+  class 1>==|PPMMMPNNNNNNNNN: 1 minimal points, steps 
+  class 1>=>|PPPPNPMMNNNNNNN: 1 minimal points, steps 
+  class 1>>1|PPPMNPPNNNNNNNN: 1 minimal points, steps r2
+  class 1>>1|PPPPMPPMNNNNNNN: 1 minimal points, steps r2
+  class 1>>=|PPPMMPPNNNNNNNN: 1 minimal points, steps r2
+  class 1>>>|PPPPNPPMNNNNNNN: 2 minimal points, steps r2
+  class =1=>|PPMMNPMMNNNNNNN: 1 minimal points, steps 
+  class =>11|PPPMNPPMNNNNNNN: 1 minimal points, steps 
+  class =>1=|PPPMMPPMMNNNNNN: 1 minimal points, steps 
+  class =>1>|PPPMNPPMNNNNNNN: 1 minimal points, steps 
+  class =>=1|PPMMNPMMNNNNNNN: 1 minimal points, steps 
+  class =>==|PPMMMPMMMNNNNNN: 1 minimal points, steps 
+  class =>>1|PPPMNPPMNNNNNNN: 1 minimal points, steps r2
+  class =>>=|PPPMMPPMMNNNNNN: 1 minimal points, steps r2
+  class =>>=|PPPNNPPNNNNNNNN: 1 minimal points, steps r2
+  class =>>>|PPPMNPPMNNNNNNN: 1 minimal points, steps r2
+  class >11>|PPPPNPMNNNNNNNN: 1 minimal points, steps r1 
+  class >1=>|PPPPNPMMNNNNNNN: 1 minimal points, steps r1 
+  class >1>1|PPPPMPMNNNNNNNN: 1 minimal points, steps 
+  class >1>=|PPPMMPMNNNNNNNN: 1 minimal points, steps 
+  class >1>>|PPPPMPMNNNNNNNN: 1 minimal points, steps r1 
+  class >=11|PPPPMNNNNNNNNNN: 1 minimal points, steps 
+  class >=1=|PPPMMNNNNNNNNNN: 1 minimal points, steps 
+  class >=1>|PPPPMNNNNNNNNNN: 1 minimal points, steps r1 
+  class >==>|PPPPNNNNNNNNNNN: 1 minimal points, steps r1 
+  class >>11|PPPPMPMNNNNNNNN: 1 minimal points, steps 
+  class >>1>|PPPPMPMNNNNNNNN: 1 minimal points, steps r1 
+  class >>1>|PPPPMPPMNNNNNNN: 1 minimal points, steps r1 
+  class >>1>|PPPPNPPMNNNNNNN: 2 minimal points, steps r1 
+  class >>=1|PPPPMPNNNNNNNNN: 1 minimal points, steps 
+  class >>=>|PPPPMPMMNNNNNNN: 1 minimal points, steps r1 
+  class >>=>|PPPPMPNNNNNNNNN: 1 minimal points, steps r1 
+  class >>=>|PPPPNPMMNNNNNNN: 1 minimal points, steps r1 
+  class >>>1|PPPPMPPNNNNNNNN: 2 minimal points, steps r2
+  class >>>=|PPPMMPPNNNNNNNN: 1 minimal points, steps r2
+  class >>>>|PPPPMPPMNNNNNNN: 1 minimal points, steps r1 r2
+  class >>>>|PPPPMPPNNNNNNNN: 2 minimal points, steps r1 r2
+  class >>>>|PPPPNPPMNNNNNNN: 2 minimal points, steps r1 r2
+  class >>>>|PPPPNPPNNNNNNNN: 1 minimal points, steps r1 r2
+far points 78: signature changes 0, shift/classification differences 0, (a)/(b) failures 0

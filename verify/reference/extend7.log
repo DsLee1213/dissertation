@@ -1,0 +1,18 @@
+stab_H(L_1(e1+e3)) for n=7: 16 elements (1s)
+|S_7-image| = 5040
+counterexamples (outside S_7 at t=1): 12
+  counterexample 0 extends to H_8 with D = t^-6 (hence to H_n for all n >= 8)
+  counterexample 1 extends to H_8 with D = t^-6 (hence to H_n for all n >= 8)
+  counterexample 2 extends to H_8 with D = t^-6 (hence to H_n for all n >= 8)
+  counterexample 3 extends to H_8 with D = t^-6 (hence to H_n for all n >= 8)
+  counterexample 4 extends to H_8 with D = t^-6 (hence to H_n for all n >= 8)
+  counterexample 5 extends to H_8 with D = t^-6 (hence to H_n for all n >= 8)
+  counterexample 6 extends to H_8 with D = t^-6 (hence to H_n for all n >= 8)
+  counterexample 7 extends to H_8 with D = t^-6 (hence to H_n for all n >= 8)
+  counterexample 8 extends to H_8 with D = t^-6 (hence to H_n for all n >= 8)
+  counterexample 9 extends to H_8 with D = t^-6 (hence to H_n for all n >= 8)
+  counterexample 10 extends to H_8 with D = t^-6 (hence to H_n for all n >= 8)
+  counterexample 11 extends to H_8 with D = t^-6 (hence to H_n for all n >= 8)
+some n=7 counterexample extends: True
+n = 8: h~ unitary for N_8: True ; |S_8-image| = 40320 ; h~(1) in S_8-image: False (0s)
+n = 9: h~ unitary for N_9: True ; |S_9-image| = 362880 ; h~(1) in S_9-image: False (1s)

@@ -1,0 +1,6 @@
+OK  Ch.13: P^-1 x P = t U_x, P^-1 Y P = t^3 U_Y, t^-1 P^-1 a_{c-1} P = Omega(t^c) (c<=4), U_Y Omega(q) U_Y^-1 = Omega(tq)
+OK  Ch.14: tau b = t b, kappa b = b, and g_5, g_7, g_21 are isometries fixing b
+OK  Ch.17: R (length 76) evaluates to I and R' (length 57) to t^10 I; both agree with relators_P0_R.txt
+OK  Ch.12: h lies in U_5(3), and h(1) is as displayed
+OK  Ch.12: h_0 lies in U_6(2), h_0^2 = t^2 I, h_0(1) as stated, lambda for t^m h_0 as stated
+OK  Ch.16: b = e_2+e_4 isotropic (n=7), g_1 unitary and fixes b, Theta_{g_1} as stated

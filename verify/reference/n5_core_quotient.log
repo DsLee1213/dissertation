@@ -1,0 +1,64 @@
+[    0s] === truncation level M = 0 ===
+[    0s]    level <= 0: chains of length 1: 64 rooted orbits -> 24 unrooted
+[    0s]    level <= 0: chains of length 2: 273 rooted orbits -> 158 unrooted
+[    0s]    level <= 0: chains of length 3: 360 rooted orbits -> 285 unrooted
+[    0s]    0-simplex orbits: 1, sum 1/|stab| = 1/5
+[    0s]    1-simplex orbits: 5, sum 1/|stab| = 4
+[    0s]    2-simplex orbits: 10, sum 1/|stab| = 10
+[    0s]    3-simplex orbits: 8, sum 1/|stab| = 25/4
+[    0s]    orbifold Euler characteristic of Q_0: -1/20 ;  topological chi(Q_0) = -2
+[    0s]    check k=0: sum_sigma |V(sigma)|/|stab sigma| = 1/5  vs  N_k * sum_m 1/|stab L_m| = 1/5  OK
+[    0s]    check k=1: sum_sigma |V(sigma)|/|stab sigma| = 8  vs  N_k * sum_m 1/|stab L_m| = 8  OK
+[    0s]    check k=2: sum_sigma |V(sigma)|/|stab sigma| = 30  vs  N_k * sum_m 1/|stab L_m| = 30  OK
+[    0s]    check k=3: sum_sigma |V(sigma)|/|stab sigma| = 25  vs  N_k * sum_m 1/|stab L_m| = 25  OK
+[    0s]    Delta'/H restricted to level <= 0: 24 vertices, 158 edges, 285 triangles; chi = 151
+[    0s]    presentation of pi_1(Q_0): 135 generators, 285 relators
+[    0s]    Tietze simplification: 0 generators, 0 relators remain  => pi_1(Q_0) = 1
+[    0s] === truncation level M = 1 ===
+[    0s]    level <= 1: chains of length 1: 307 rooted orbits -> 103 unrooted
+[    0s]    level <= 1: chains of length 2: 1361 rooted orbits -> 773 unrooted
+[    0s]    level <= 1: chains of length 3: 1830 rooted orbits -> 1443 unrooted
+[    0s]    0-simplex orbits: 2, sum 1/|stab| = 9/20
+[    0s]    1-simplex orbits: 19, sum 1/|stab| = 14
+[    0s]    2-simplex orbits: 47, sum 1/|stab| = 44
+[    0s]    3-simplex orbits: 35, sum 1/|stab| = 129/4
+[    0s]    orbifold Euler characteristic of Q_1: -9/5 ;  topological chi(Q_1) = -5
+[    0s]    check k=0: sum_sigma |V(sigma)|/|stab sigma| = 9/20  vs  N_k * sum_m 1/|stab L_m| = 9/20  OK
+[    0s]    check k=1: sum_sigma |V(sigma)|/|stab sigma| = 28  vs  N_k * sum_m 1/|stab L_m| = 28  OK
+[    0s]    check k=2: sum_sigma |V(sigma)|/|stab sigma| = 132  vs  N_k * sum_m 1/|stab L_m| = 132  OK
+[    0s]    check k=3: sum_sigma |V(sigma)|/|stab sigma| = 129  vs  N_k * sum_m 1/|stab L_m| = 129  OK
+[    0s]    Delta'/H restricted to level <= 1: 103 vertices, 773 edges, 1443 triangles; chi = 773
+[    0s]    presentation of pi_1(Q_1): 671 generators, 1443 relators
+[    1s]    Tietze simplification: 0 generators, 0 relators remain  => pi_1(Q_1) = 1
+[    1s] === truncation level M = 2 ===
+[    1s]    level <= 2: chains of length 1: 438 rooted orbits -> 146 unrooted
+[    1s]    level <= 2: chains of length 2: 1923 rooted orbits -> 1093 unrooted
+[    1s]    level <= 2: chains of length 3: 2574 rooted orbits -> 2031 unrooted
+[    1s]    0-simplex orbits: 3, sum 1/|stab| = 77/160
+[    1s]    1-simplex orbits: 28, sum 1/|stab| = 249/16
+[    1s]    2-simplex orbits: 67, sum 1/|stab| = 401/8
+[    1s]    3-simplex orbits: 48, sum 1/|stab| = 75/2
+[    1s]    orbifold Euler characteristic of Q_2: -393/160 ;  topological chi(Q_2) = -6
+[    1s]    check k=0: sum_sigma |V(sigma)|/|stab sigma| = 77/160  vs  N_k * sum_m 1/|stab L_m| = 77/160  OK
+[    1s]    check k=1: sum_sigma |V(sigma)|/|stab sigma| = 249/8  vs  N_k * sum_m 1/|stab L_m| = 249/8  OK
+[    1s]    check k=2: sum_sigma |V(sigma)|/|stab sigma| = 1203/8  vs  N_k * sum_m 1/|stab L_m| = 1203/8  OK
+[    1s]    check k=3: sum_sigma |V(sigma)|/|stab sigma| = 150  vs  N_k * sum_m 1/|stab L_m| = 150  OK
+[    1s]    Delta'/H restricted to level <= 2: 146 vertices, 1093 edges, 2031 triangles; chi = 1084
+[    1s]    presentation of pi_1(Q_2): 948 generators, 2031 relators
+[    1s]    Tietze simplification: 0 generators, 0 relators remain  => pi_1(Q_2) = 1
+[    1s] === truncation level M = 3 ===
+[    1s]    level <= 3: chains of length 1: 544 rooted orbits -> 182 unrooted
+[    1s]    level <= 3: chains of length 2: 2346 rooted orbits -> 1339 unrooted
+[    1s]    level <= 3: chains of length 3: 3108 rooted orbits -> 2457 unrooted
+[    1s]    0-simplex orbits: 4, sum 1/|stab| = 621/1280
+[    1s]    1-simplex orbits: 37, sum 1/|stab| = 2017/128
+[    1s]    2-simplex orbits: 84, sum 1/|stab| = 3257/64
+[    1s]    3-simplex orbits: 57, sum 1/|stab| = 1221/32
+[    1s]    orbifold Euler characteristic of Q_3: -3249/1280 ;  topological chi(Q_3) = -6
+[    1s]    check k=0: sum_sigma |V(sigma)|/|stab sigma| = 621/1280  vs  N_k * sum_m 1/|stab L_m| = 621/1280  OK
+[    1s]    check k=1: sum_sigma |V(sigma)|/|stab sigma| = 2017/64  vs  N_k * sum_m 1/|stab L_m| = 2017/64  OK
+[    1s]    check k=2: sum_sigma |V(sigma)|/|stab sigma| = 9771/64  vs  N_k * sum_m 1/|stab L_m| = 9771/64  OK
+[    1s]    check k=3: sum_sigma |V(sigma)|/|stab sigma| = 1221/8  vs  N_k * sum_m 1/|stab L_m| = 1221/8  OK
+[    1s]    Delta'/H restricted to level <= 3: 182 vertices, 1339 edges, 2457 triangles; chi = 1300
+[    1s]    presentation of pi_1(Q_3): 1158 generators, 2457 relators
+[    2s]    Tietze simplification: 0 generators, 0 relators remain  => pi_1(Q_3) = 1

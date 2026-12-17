@@ -1,0 +1,16 @@
+n = 5: |image of S_n at t = 1| = 120
+13 representatives of the <C>-orbits on Link([I]); dimensions tested: [1, 2, 3]
+   W dim 1: |stab_H(L_W)| = 5 ; elements whose value at t = 1 lies outside the image of S_n: 0  (0s)
+   W dim 1: |stab_H(L_W)| = 5 ; elements whose value at t = 1 lies outside the image of S_n: 0  (0s)
+   W dim 1: |stab_H(L_W)| = 4 ; elements whose value at t = 1 lies outside the image of S_n: 0  (0s)
+   W dim 2: |stab_H(L_W)| = 5 ; elements whose value at t = 1 lies outside the image of S_n: 0  (0s)
+   W dim 2: |stab_H(L_W)| = 5 ; elements whose value at t = 1 lies outside the image of S_n: 0  (0s)
+   W dim 2: |stab_H(L_W)| = 5 ; elements whose value at t = 1 lies outside the image of S_n: 0  (0s)
+   W dim 2: |stab_H(L_W)| = 4 ; elements whose value at t = 1 lies outside the image of S_n: 0  (0s)
+   W dim 2: |stab_H(L_W)| = 5 ; elements whose value at t = 1 lies outside the image of S_n: 0  (0s)
+   W dim 2: |stab_H(L_W)| = 4 ; elements whose value at t = 1 lies outside the image of S_n: 0  (0s)
+   W dim 2: |stab_H(L_W)| = 4 ; elements whose value at t = 1 lies outside the image of S_n: 0  (0s)
+   W dim 3: |stab_H(L_W)| = 5 ; elements whose value at t = 1 lies outside the image of S_n: 0  (0s)
+   W dim 3: |stab_H(L_W)| = 5 ; elements whose value at t = 1 lies outside the image of S_n: 0  (0s)
+   W dim 3: |stab_H(L_W)| = 4 ; elements whose value at t = 1 lies outside the image of S_n: 0  (0s)
+stabilizer elements outside the braid image (certified by their value at t = 1): 0

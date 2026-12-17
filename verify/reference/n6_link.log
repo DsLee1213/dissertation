@@ -1,0 +1,29 @@
+|stab_H([I])| = 6
+neighbors: 372 in 76 <C>-orbits (sizes {1: 4, 2: 4, 3: 16, 6: 52}; by dimension of W {1: 7, 2: 31, 3: 31, 4: 7})
+flag complex of F_2^5: 2015 edges between consecutive dimensions, 2635 others; 339 pairs of <C>-orbits joined by consecutive incidences
+representatives (order, abelian): I (6, True) l1 (8, True) l2 (8, False) l3 (16, True) Pi1 (32, False) Pi2 (384, False)
+classification done (3s)
+  type I   |stab|    6 : 160 neighbors; <C>-orbit sizes {1: 2, 2: 4, 3: 10, 6: 20}; by dim of W {1: 16, 2: 64, 3: 64, 4: 16}
+  type l1  |stab|    8 :  84 neighbors; <C>-orbit sizes {6: 14}; by dim of W {1: 6, 2: 36, 3: 36, 4: 6}
+  type l2  |stab|    8 :  72 neighbors; <C>-orbit sizes {6: 12}; by dim of W {1: 6, 2: 30, 3: 30, 4: 6}
+  type l3  |stab|   16 :  42 neighbors; <C>-orbit sizes {3: 6, 6: 4}; by dim of W {1: 3, 2: 18, 3: 18, 4: 3}
+  type Pi1 |stab|   32 :  12 neighbors; <C>-orbit sizes {6: 2}; by dim of W {2: 6, 3: 6}
+  type Pi2 |stab|  384 :   2 neighbors; <C>-orbit sizes {1: 2}; by dim of W {2: 1, 3: 1}
+unclassified: 0
+  group points in Link(l1): 84 * 8 / 6 = 112
+  group points in Link(l2): 72 * 8 / 6 = 96
+  group points in Link(l3): 42 * 16 / 6 = 112
+  group points in Link(Pi1): 12 * 32 / 6 = 64
+  group points in Link(Pi2): 2 * 384 / 6 = 128
+loops at [I]: 36/2 = 18 ; loop stabilizer orders {1: 20, 2: 10, 3: 4, 6: 2}
+  edge orbits [I]--l1: 14, stabilizer orders {1: 14}
+  edge orbits [I]--l2: 12, stabilizer orders {1: 12}
+  edge orbits [I]--l3: 10, stabilizer orders {1: 4, 2: 6}
+  edge orbits [I]--Pi1: 2, stabilizer orders {1: 2}
+  edge orbits [I]--Pi2: 2, stabilizer orders {6: 2}
+  |stab_H(L_2(l1))| = 128 (1s)
+  |stab_H(L_2(l2))| = 128 (1s)
+  |stab_H(L_2(l3))| = 256 (3s)
+  |stab_H(L_2(Pi1))| = 1536 (1s)
+  |stab_H(L_2(Pi2))| = 24576 (12s)
+total 22s

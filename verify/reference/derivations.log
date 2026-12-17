@@ -1,0 +1,13 @@
+r_3 = r_1 r_2 as words: True
+relator 3: 2 steps, uses [1, 2]
+relator 5: 2 steps, uses [1, 4]
+relator 6: 2 steps, uses [1, 4]
+relator 7: 3 steps, uses [2, 4, 5]
+relator 8: 2 steps, uses [1, 2]
+relator 9: 2 steps, uses [1, 7]
+relator 10: 2 steps, uses [2, 9]
+relator 11: 2 steps, uses [2, 5]
+relator 12: 5 steps, uses [1, 4, 6, 10]
+relator 13: 2 steps, uses [1, 10]
+relator 14: 2 steps, uses [4, 9]
+underived: [] ; longest derivation: 5 steps

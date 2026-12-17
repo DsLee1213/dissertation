@@ -1,0 +1,5 @@
+P_0: 20 relators after Tietze moves, 14 up to cyclic rotation and inversion; lengths [5, 8, 13, 13, 14, 14, 15, 17, 18, 18, 18, 20, 21, 21]
+P_1: 121 relators after Tietze moves, 82 up to cyclic rotation and inversion; lengths [5, 8, 13, 13, 14, 14, 15, 17, 17, 18, 18, 18, 20, 20, 21, 21, 26, 26, 27, 48, 48, 55, 58, 61, 62, 68, 69, 72, 72, 76, 7
+every relator of P_0 is a relator of P_1: True
+relators_P0_R.txt: lines 1-14 are r_1, ..., r_14 = P_0 in this order: True ; line 15 (R, length 76) is a relator of P_1: True
+identical to data/presentation.txt: True

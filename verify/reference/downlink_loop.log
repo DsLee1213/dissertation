@@ -1,0 +1,10 @@
+down-link of L_1 in X_0: 20 group points, 40 edges, 20 triangles; connected: True; Euler characteristic 0
+pi_1: 1 generators, 0 relators after Tietze moves; H_1 = Z^1  => infinite cyclic
+non-tree edges whose loop is nontrivial: 3 of 21
+shortest nontrivial loop gamma: 9 vertices (8 edges)
+group points of gamma reached within radius 4 of [I] (136256 vertices) (3s)
+product of the steps = a^0 (closing power a^0)
+R' length 57 ; as a matrix (a, b -> beta_5(s1 s2 s3 s4), beta_5(s1)^-1): t^10 I
+R' = aBaBAbaabAbbAbaBaBAbABaaBaaaBaBAbaBabAbaaBaaBaBAbABaaBAAA
+equals R' in relators_P0_R.txt (line 16) and relators_F.txt (line 5): True
+region_input.txt: C = beta_5(s1 s2 s3 s4): True ; KAPPA = kappa: True ; the 40 steps: True ; the loop gamma (GAMMA, 9 group points): True

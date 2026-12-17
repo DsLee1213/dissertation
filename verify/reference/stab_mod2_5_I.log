@@ -1,0 +1,2 @@
+n = 5: |image of S_n at t = 1| = 120
+stab_H([I]): order 5 ; elements whose value at t = 1 lies outside the image of S_n: 0

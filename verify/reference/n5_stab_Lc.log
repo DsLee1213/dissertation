@@ -1,0 +1,3 @@
+vertex L_2: |stab_H| = 32  (4 * 8^1 = 32: True)  (0s)
+vertex L_3: |stab_H| = 256  (4 * 8^2 = 256: True)  (1s)
+vertex L_4: |stab_H| = 2048  (4 * 8^3 = 2048: True)  (30s)

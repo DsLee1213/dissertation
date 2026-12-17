@@ -1,0 +1,6 @@
+tau b = t b: True
+kappa^4 = I exactly: True
+kappa fixes L_1, order modulo scalars: True 4
+Orb_7 sizes: {0: 63666, 1: 70213, 2: 69033, 3: 68777, 4: 68732} (2s)
+Link(L_0) -> G-orbits of L_j: {0: 40, 1: 25} (2s)
+Link(L_1) -> G-orbits of L_j: {2: 5, 1: 40, 0: 19, None: 1} (2s)

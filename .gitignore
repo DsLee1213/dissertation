@@ -1,0 +1,22 @@
+# compiled programs (./build.sh writes them next to their sources): every file without an extension in the program folders
+/A1_tools/*
+!/A1_tools/*.*
+/A2_four_five/*
+!/A2_four_five/*.*
+/A3_presentation/*
+!/A3_presentation/*.*
+/A4_salter/*
+!/A4_salter/*.*
+/A5_six/*
+!/A5_six/*.*
+/A6_identities/*
+!/A6_identities/*.*
+/verify/suite
+# files written by the programs in data/; the stored inputs are kept
+/data/*
+!/data/n6_coset_input.txt
+!/data/n6_reps.txt
+!/data/presentation.txt
+!/data/region_input.txt
+!/data/relators_F.txt
+!/data/relators_P0_R.txt

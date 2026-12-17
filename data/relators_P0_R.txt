@@ -1,0 +1,16 @@
+AAAAA
+AbAbAbAb
+AAAAAAbAbAbAb
+AAAbAABaaBAAb
+AAABaaaBaabAAb
+AAAbAABaaBaaab
+AAABaBaaBABaBAb
+AAAAAbABaBaBaBaaB
+AAAAbAAbAbaaaBabAb
+AAAAbABaBaaaaBabAb
+AAABaaaBaaaBaBaBAb
+AAbAAbABaBaaBaaBabAb
+AAAABaaaaBaBAbAAAAbAb
+AAABaBAbAABaaBaaBaBAb
+AAAAAAABaBAbaaaaBabAbABaBAbaBabAbABaBAbAAABabAbaaaaaaBabAbaBaBAbABabAbaBaBAb
+aBaBAbaabAbbAbaBaBAbABaaBaaaBaBAbaBabAbaaBaaBaBAbABaaBAAA

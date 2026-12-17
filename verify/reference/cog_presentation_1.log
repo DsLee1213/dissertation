@@ -1,0 +1,12 @@
+[    0s] stab_H(L_0): order 5, 1 generators
+[    0s] stab_H(L_1): order 4, 1 generators
+[    0s] flag orbits by length: {1: 103, 2: 773, 3: 1443, 4: 774}
+[    1s] local groups computed; classes with root-moving elements: 17
+[    2s] scwol: 3093 vertices, 21040 edges
+[    2s] tree edges 3092, non-tree edges 17948
+[    2s] raw presentation: 17969 symbols, 36921 relators
+[    2s] relators not satisfied by the matrices: 0
+[    2s] after Tietze elimination: 2 generators, 121 relators
+[    2s] surviving generators: ['k', 'v0_0']
+[    2s] the remaining generators are a = s1 s2 s3 s4 and b = s1^-1 (modulo scalars)
+[    2s] wrote cog_tietze_M1.txt

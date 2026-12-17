@@ -1,0 +1,24 @@
+labels of Link(L_c): 40 downward, 20 horizontal (6 points, 8 lines, 6 planes), 5 upward; the same for c = 2, 3: True
+type of the neighbor attached to a subspace of dimension d = type of L_c - d (mod 4): True
+
+stage (1): the level-c vertices with the cones over their down-links
+   down-link of L_c (full subcomplex on the 40 downward vertices): 40 vertices, 128 edges, 96 triangles (chi = 8); connected: True; generators after Tietze simplification: 0  => simply connected
+
+stage (2): horizontal edges {L_c, w} with w a point or a plane (type difference +-1)
+   6 edges with w of dimension 1: down-link of 8 vertices
+   6 edges with w of dimension 3: down-link of 8 vertices
+   12 edges, down-link nonempty and connected for all: True
+
+stage (3): horizontal edges {L_c, w} with w a line (type difference 2)
+   w = [0, 1, 2, 3]               down-link: 2 vertices in 2 components; with the 3 horizontal vertices incident with w: connected True
+   w = [0, 1, 4, 5]               down-link: 2 vertices in 2 components; with the 3 horizontal vertices incident with w: connected True
+   w = [0, 1, 8, 9]               down-link: 2 vertices in 2 components; with the 3 horizontal vertices incident with w: connected True
+   w = [0, 1, 14, 15]             down-link: 2 vertices in 2 components; with the 3 horizontal vertices incident with w: connected True
+   w = [0, 6, 10, 12]             down-link: 2 vertices in 2 components; with the 3 horizontal vertices incident with w: connected True
+   w = [0, 6, 11, 13]             down-link: 2 vertices in 2 components; with the 3 horizontal vertices incident with w: connected True
+   w = [0, 7, 10, 13]             down-link: 2 vertices in 2 components; with the 3 horizontal vertices incident with w: connected True
+   w = [0, 7, 11, 12]             down-link: 2 vertices in 2 components; with the 3 horizontal vertices incident with w: connected True
+   8 edges, link connected after stage (2) for all: True
+
+horizontal triangles {L_c, w, z}: 36, each with exactly one edge of type difference 2: True
+pi_1(X_{c-1}) -> pi_1(X_c) is an isomorphism for every c >= 2: all checks passed

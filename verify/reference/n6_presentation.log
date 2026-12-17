@@ -1,0 +1,24 @@
+representative stabilizer orders: I 6 l1 8 l2 8 l3 16 Pi1 32 Pi2 384
+I: |stab| = 6, 76 orbits on the link, 76 of them in Y; composition {I: 160, Pi1: 12, Pi2: 2, l1: 84, l2: 72, l3: 42}; 'out' orbits by stabilizer order {} (4s)
+l1: |stab| = 8, 92 orbits on the link, 76 of them in Y; composition {I: 112, Pi1: 20, l1: 124, l2: 72, l3: 28, out: 16}; 'out' orbits by stabilizer order {128: 12, 256: 4} (26s)
+l2: |stab| = 8, 96 orbits on the link, 74 of them in Y; composition {I: 96, Pi1: 26, l1: 72, l2: 120, l3: 28, out: 30}; 'out' orbits by stabilizer order {96: 6, 128: 10, 256: 6} (61s)
+l3: |stab| = 16, 72 orbits on the link, 54 of them in Y; composition {I: 112, Pi2: 6, l1: 56, l2: 56, l3: 112, out: 30}; 'out' orbits by stabilizer order {128: 4, 256: 12, 1024: 2} (117s)
+Pi1: |stab| = 32, 68 orbits on the link, 40 of them in Y; composition {I: 64, Pi1: 62, l1: 80, l2: 104, out: 62}; 'out' orbits by stabilizer order {96: 6, 128: 6, 256: 14, 1536: 2} (136s)
+Pi2: |stab| = 384, 20 orbits on the link, 10 of them in Y; composition {I: 128, Pi2: 32, l3: 144, out: 68}; 'out' orbits by stabilizer order {256: 4, 1024: 4, 24576: 2} (161s)
+stabilizers modulo homotheties: I 6 l1 8 l2 8 l3 16 Pi1 32 Pi2 384
+I: 2 generators of the stabilizer
+l1: 2 generators of the stabilizer
+l2: 2 generators of the stabilizer
+l3: 3 generators of the stabilizer
+Pi1: 3 generators of the stabilizer
+Pi2: 3 generators of the stabilizer
+relations so far {multiplication: 1340, identity: 6, tree: 14, reversal: 330, edge stabilizer: 1342} (163s)
+I: 4650 link edges between neighbors in Y, 828 orbits (163s)
+l1: 4332 link edges between neighbors in Y, 672 orbits (163s)
+l2: 4057 link edges between neighbors in Y, 636 orbits (163s)
+l3: 4057 link edges between neighbors in Y, 399 orbits (163s)
+Pi1: 3488 link edges between neighbors in Y, 240 orbits (163s)
+Pi2: 3480 link edges between neighbors in Y, 39 orbits (163s)
+braid generators as words, lengths [3, 3, 3, 3, 3]
+letters 784, relations 5846 {multiplication: 1340, identity: 6, tree: 14, reversal: 330, edge stabilizer: 1342, triangle: 2814}, subgroup generators 5 (163s)
+identical to data/n6_coset_input.txt: True

@@ -1,0 +1,3 @@
+n=6 p=3: space of invariant sesquilinear forms with exponents in [-1,1]: dim 2
+   centralizer of the asymmetry: dim 5 -> 243 candidates
+   constant isometries: 36 ; in F_p^x.S_n: 12 ; outside: 24  => NOT FULL

@@ -1,0 +1,12 @@
+n =  3  O(Q_n) = O^-_{2}(2)         [O(Q_n):S_n] = 1                      f_n = 1   index 1
+n =  4  O(Q_n) = 2^{2}.O^-_{2}(2)   [O(Q_n):S_n] = 1                      f_n = 1   index 1
+n =  5  O(Q_n) = O^-_{4}(2)         [O(Q_n):S_n] = 1                      f_n = 1   index 1
+n =  6  O(Q_n) = Sp_{4}(2)          [O(Q_n):S_n] = 1                      f_n = 1   index 2
+n =  7  O(Q_n) = O^+_{6}(2)         [O(Q_n):S_n] = 8                      f_n = 1   index 8
+n =  8  O(Q_n) = 2^{6}.O^+_{6}(2)   [O(Q_n):S_n] = 64                     f_n = 1   index 128
+n =  9  O(Q_n) = O^+_{8}(2)         [O(Q_n):S_n] = 960                    f_n = 3   index 2880
+n = 10  O(Q_n) = Sp_{8}(2)          [O(Q_n):S_n] = 13056                  f_n = 2   index 52224
+n = 11  O(Q_n) = O^-_{10}(2)        [O(Q_n):S_n] = 1253376                f_n = 3   index 3760128
+n = 12  O(Q_n) = 2^{10}.O^-_{10}(2) [O(Q_n):S_n] = 106954752              f_n = 2   index 855638016
+n = 13  O(Q_n) = O^-_{12}(2)        [O(Q_n):S_n] = 16577986560            f_n = 5   index 82889932800
+n = 14  O(Q_n) = Sp_{12}(2)         [O(Q_n):S_n] = 2387230064640          f_n = 4   index 19097840517120
